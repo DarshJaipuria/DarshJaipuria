@@ -18,9 +18,10 @@ I'm a Class 12 student from Kolkata interested in Python, local AI tools, and we
 
 ## 🛠️ Core Tools
 
-[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white]
-[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black]
-[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white]
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</p>
 
 ---
 
@@ -54,9 +55,13 @@ A browser-based 3D arcade racing game built with Three.js featuring an AI oppone
 
 ## 📬 Connect with Me
 
-[[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white]](https://www.linkedin.com/in/darshjaipuria/)
-[[https://img.shields.io/badge/Portfolio-darshjaipuria.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white]](https://darshjaipuria.vercel.app)
-
----
+<p>
+  <a href="https://www.linkedin.com/in/darshjaipuria/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://darshjaipuria.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+</p>
 
 *"Learning by building, one project at a time."*
