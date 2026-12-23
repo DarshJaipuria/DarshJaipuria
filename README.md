@@ -45,8 +45,10 @@ I'm a Class 12 student passionate about Artificial Intelligence and Data Science
 
 ## 📂 Projects
 
+- **[Infinity](https://github.com/DarshJaipuria/Infinity)** — Privacy-first local desktop AI agent powered by Ollama with modular plugins, workflows, and a web frontend ([Live Demo](https://infinity-omega-two.vercel.app)).
+
 ### 🚀 Neon Void — 2D Arcade Engine
-A custom 2D space shooter built for Harvard's CS50. Engineered from scratch featuring infinite parallax background scrolling, a localized vector particle engine, state-driven boss mechanics, and dynamic screen shake algorithms. 
+A Harvard CS50x Scratch 2D arcade space shooter. Engineered from scratch featuring infinite parallax background scrolling, a localized vector particle engine, state-driven boss mechanics, and dynamic screen shake algorithms.
 → [View Project](https://github.com/DarshJaipuria/neon-void)
 
 ### 🏏 Hand Cricket Game
@@ -74,7 +76,8 @@ drift physics, nitro boost, tire smoke particles & procedural engine audio.
 
 ## 📬 Connect with Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/darsh-jaipuria-99382937a)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/darshjaipuria/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-darshjaipuria.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://darshjaipuria.vercel.app)
 
 ---
 
